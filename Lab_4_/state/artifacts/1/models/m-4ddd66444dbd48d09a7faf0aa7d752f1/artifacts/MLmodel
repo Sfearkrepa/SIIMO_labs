@@ -1,0 +1,35 @@
+artifact_path: mlflow-artifacts:/1/models/m-4ddd66444dbd48d09a7faf0aa7d752f1/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.3
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+is_signature_from_type_hint: false
+mlflow_version: 3.5.0
+model_id: m-4ddd66444dbd48d09a7faf0aa7d752f1
+model_size_bytes: 8755
+model_uuid: m-4ddd66444dbd48d09a7faf0aa7d752f1
+prompts: null
+run_id: 7a4b5fdfa9ff4a30963834fe5eec4ce3
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "double", "name": "income", "required": false}, {"type": "double",
+    "name": "product_spend", "required": true}, {"type": "double", "name": "recency_days",
+    "required": true}, {"type": "double", "name": "purchase_count", "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int32", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-12-03 06:41:51.474720'

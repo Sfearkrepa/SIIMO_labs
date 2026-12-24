@@ -1,0 +1,147 @@
+{
+  "dataset": {
+    "sha256": "cd0affa36b1b981e80ba0e27767e9b3ab723f7a3dba948f722af81abc6b990ea",
+    "train": 1344,
+    "validation": 448,
+    "test": 448,
+    "features": [
+      "income",
+      "product_spend",
+      "recency_days",
+      "purchase_count"
+    ],
+    "seed": 42,
+    "missing_income": {
+      "train": 16,
+      "validation": 3,
+      "test": 5
+    },
+    "train_income_median": 51277.0
+  },
+  "environment": {
+    "python": "3.12.3",
+    "mlflow": "3.5.0",
+    "sklearn": "1.7.2"
+  },
+  "experiment_id": "1",
+  "runs": [
+    {
+      "algorithm": "KMeans",
+      "k": 2,
+      "n_init": 20,
+      "seed": 42,
+      "scaler": "log1p money + StandardScaler",
+      "train_rows": 1344,
+      "val_silhouette": 0.4204408849057577,
+      "val_calinski_harabasz": 401.17954033282433,
+      "val_davies_bouldin": 0.9513599961353708,
+      "run_id": "7a4b5fdfa9ff4a30963834fe5eec4ce3",
+      "model_uri": "models:/m-4ddd66444dbd48d09a7faf0aa7d752f1"
+    },
+    {
+      "algorithm": "KMeans",
+      "k": 3,
+      "n_init": 20,
+      "seed": 42,
+      "scaler": "log1p money + StandardScaler",
+      "train_rows": 1344,
+      "val_silhouette": 0.3547692370771863,
+      "val_calinski_harabasz": 313.7682122550877,
+      "val_davies_bouldin": 0.9872946275555744,
+      "run_id": "1dc9a5936f684aa2af5b9b756644fd87",
+      "model_uri": "models:/m-6f0de4c5339345169be7330ba84bf8e1"
+    },
+    {
+      "algorithm": "KMeans",
+      "k": 4,
+      "n_init": 20,
+      "seed": 42,
+      "scaler": "log1p money + StandardScaler",
+      "train_rows": 1344,
+      "val_silhouette": 0.31637891727257605,
+      "val_calinski_harabasz": 295.7692713598084,
+      "val_davies_bouldin": 1.1456289344988684,
+      "run_id": "672dfdd25d2547e0b5cdae54ad486395",
+      "model_uri": "models:/m-c85e721ed80140efae494cadefd76b9b"
+    },
+    {
+      "algorithm": "KMeans",
+      "k": 5,
+      "n_init": 20,
+      "seed": 42,
+      "scaler": "log1p money + StandardScaler",
+      "train_rows": 1344,
+      "val_silhouette": 0.31546947412945464,
+      "val_calinski_harabasz": 275.8563753483301,
+      "val_davies_bouldin": 1.1280656801242377,
+      "run_id": "1bd69e76aec94f6eb6ee3a7aca6ee498",
+      "model_uri": "models:/m-15d0f311973a402c819e221d9a48c0c7"
+    },
+    {
+      "algorithm": "KMeans",
+      "k": 6,
+      "n_init": 20,
+      "seed": 42,
+      "scaler": "log1p money + StandardScaler",
+      "train_rows": 1344,
+      "val_silhouette": 0.31472752679880106,
+      "val_calinski_harabasz": 262.7139783146619,
+      "val_davies_bouldin": 1.0823482096842099,
+      "run_id": "feb9853fb4574365ae4cdab4cbd5bc24",
+      "model_uri": "models:/m-4fa32c7264d149bab322baec05f8df6c"
+    },
+    {
+      "algorithm": "KMeans",
+      "k": 7,
+      "n_init": 20,
+      "seed": 42,
+      "scaler": "log1p money + StandardScaler",
+      "train_rows": 1344,
+      "val_silhouette": 0.29544893769778735,
+      "val_calinski_harabasz": 255.88271295289093,
+      "val_davies_bouldin": 1.0587560394892201,
+      "run_id": "1f31641cf91149fa90277b793f0cbf30",
+      "model_uri": "models:/m-47eb066ae07c427d8b4c6a226bbd0719"
+    }
+  ],
+  "releases": {
+    "baseline": {
+      "algorithm": "KMeans",
+      "k": 3,
+      "n_init": 20,
+      "seed": 42,
+      "scaler": "log1p money + StandardScaler",
+      "train_rows": 1344,
+      "val_silhouette": 0.3547692370771863,
+      "val_calinski_harabasz": 313.7682122550877,
+      "val_davies_bouldin": 0.9872946275555744,
+      "run_id": "1dc9a5936f684aa2af5b9b756644fd87",
+      "model_uri": "models:/m-6f0de4c5339345169be7330ba84bf8e1",
+      "registry_version": "1"
+    },
+    "champion": {
+      "algorithm": "KMeans",
+      "k": 2,
+      "n_init": 20,
+      "seed": 42,
+      "scaler": "log1p money + StandardScaler",
+      "train_rows": 1344,
+      "val_silhouette": 0.4204408849057577,
+      "val_calinski_harabasz": 401.17954033282433,
+      "val_davies_bouldin": 0.9513599961353708,
+      "run_id": "7a4b5fdfa9ff4a30963834fe5eec4ce3",
+      "model_uri": "models:/m-4ddd66444dbd48d09a7faf0aa7d752f1",
+      "registry_version": "2"
+    }
+  },
+  "test": {
+    "silhouette": 0.41876231473502973,
+    "calinski_harabasz": 411.29404998436377,
+    "davies_bouldin": 0.971319869161848
+  },
+  "test_sizes": {
+    "0": 184,
+    "1": 264
+  },
+  "alias_champion": "2"
+}

@@ -1,0 +1,22 @@
+{
+  "customers": [
+    {
+      "income": 57091.0,
+      "product_spend": 577.0,
+      "recency_days": 0,
+      "purchase_count": 17
+    },
+    {
+      "income": 40059.0,
+      "product_spend": 414.0,
+      "recency_days": 82,
+      "purchase_count": 11
+    },
+    {
+      "income": 46098.0,
+      "product_spend": 120.0,
+      "recency_days": 86,
+      "purchase_count": 7
+    }
+  ]
+}

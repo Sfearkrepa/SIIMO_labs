@@ -1,0 +1,4 @@
+-r requirements-api.txt
+mlflow==3.5.0
+matplotlib==3.11.2
+SQLAlchemy==2.0.44

@@ -1,0 +1,33 @@
+{
+  "model_name": "customer-personality-segmentation",
+  "version": "1",
+  "run_id": "1dc9a5936f684aa2af5b9b756644fd87",
+  "features": [
+    "income",
+    "product_spend",
+    "recency_days",
+    "purchase_count"
+  ],
+  "k": 3,
+  "sha256": "cfea50f6f4f3907a807b61dd801276aba877f7986d2e95af67d305a89bd106f0",
+  "centers": [
+    {
+      "income": 64479.659337947516,
+      "product_spend": 886.2219528987711,
+      "recency_days": 70.6480582524272,
+      "purchase_count": 18.075242718446603
+    },
+    {
+      "income": 30393.584756598793,
+      "product_spend": 58.32719047519946,
+      "recency_days": 49.68143100511073,
+      "purchase_count": 5.396933560477002
+    },
+    {
+      "income": 64940.44165695867,
+      "product_spend": 829.038647748959,
+      "recency_days": 20.191304347826105,
+      "purchase_count": 17.80869565217391
+    }
+  ]
+}
